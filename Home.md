@@ -1,1 +1,2 @@
-Welcome to the yagson wiki!
+Pages:
+[Q&A](https://github.com/amogilev/yagson/wiki/Q&A)
